@@ -1,36 +1,456 @@
-<!doctype html><html lang="es"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Escocia · alojamientos y mapa</title><style>
-:root{--ink:#183844;--muted:#53727e;--line:#e1eaed;--surface:#fff;--bg:#eff5f6;--teal:#176a74}*{box-sizing:border-box}body{font-family:system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);margin:0}main{max-width:1450px;padding:20px;margin:auto}header{background:#123e4b;color:white;border-radius:16px;padding:22px 25px}h1{font-size:clamp(23px,3vw,34px);margin:0 0 8px}header p{margin:0;color:#d0e1e5}section{background:white;padding:20px;border-radius:14px;margin-top:17px;box-shadow:0 2px 14px #173f4c12}h2{margin:0 0 10px;font-size:20px}.muted{font-size:13px;color:var(--muted)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;min-width:1000px}th{padding:14px 11px;text-align:left;background:#e8f3f3;border-bottom:2px solid #bcdbdc;white-space:nowrap}td{padding:13px 11px;border-bottom:1px solid var(--line);vertical-align:top}td b{font-weight:650}td small{display:block;margin-top:6px;color:var(--muted)}td.num{white-space:nowrap;text-align:right;font-weight:650}th.num{text-align:right}tbody tr{cursor:pointer}tbody tr:hover,tbody tr:focus{background:#eaf7f6;outline:2px solid #69acad;outline-offset:-2px}tbody tr.selected{background:#ddf0ee}.badge{white-space:nowrap;display:inline-block!important;color:#93420c!important;background:#ffecd5;padding:2px 6px;border-radius:7px;margin-left:5px}#map{height:520px;border-radius:12px;border:1px solid var(--line)}.mapwrap{display:grid;grid-template-columns:1fr;gap:10px}.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}button{border:0;background:var(--teal);color:white;border-radius:8px;padding:10px 14px;font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #86bed1}@media(max-width:650px){main{padding:10px}section{padding:12px}#map{height:440px}} .legend{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}.chip{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:9px 12px;font-size:13px;border:1px solid #dae5e7}.chip small{font-size:12px;color:#46636c}.chip i{display:inline-block;width:13px;height:13px;border-radius:50%;flex:none}.chip.edinburgh{background:#e6effd}.chip.edinburgh i{background:#2868cc}.chip.fortwilliam{background:#e1f5e9}.chip.fortwilliam i{background:#238453}.chip.inverness{background:#fff0df}.chip.inverness i{background:#bb6423}.chip.airport{background:#fce7f3}
-.chip.airport i{background:#d63384}tbody tr.city-edinburgh{background:#eff5ff}tbody tr.city-fortwilliam{background:#eaf9f0}tbody tr.city-inverness{background:#fff6ea}tbody tr.city-edinburgh:hover,tbody tr.city-edinburgh:focus{background:#d9e7fc}tbody tr.city-fortwilliam:hover,tbody tr.city-fortwilliam:focus{background:#d2f0de}tbody tr.city-inverness:hover,tbody tr.city-inverness:focus{background:#ffe9d0}tbody tr.selected{outline:3px solid #1a3948!important;outline-offset:-3px}tbody tr.selected.city-edinburgh{background:#d9e7fc}tbody tr.selected.city-fortwilliam{background:#d2f0de}tbody tr.selected.city-inverness{background:#ffe9d0}@media(max-width:650px){.chip{width:100%}}tbody tr.city-airport{background:#fce7f3}tbody tr.city-airport:hover,tbody tr.city-airport:focus{background:#f9cfe3}tbody tr.selected.city-airport{background:#f5b5d2}</style></head><body><main><header><h1>🏨 Alojamientos del viaje a Escocia</h1><p>Compara los 7 alojamientos con sus fechas, características y precios. Pulsa cualquier fila para localizarla en el mapa.</p></header><section><h2>Tabla de alojamientos</h2><p class="muted">Pulsa en el nombre o en cualquier parte de una fila para centrar el mapa. Los colores agrupan los alojamientos por ciudad. Son 7 opciones de la tabla, no 7 reservas confirmadas; Glen Mhor figura expresamente como no reservado.</p><div class="legend" role="group" aria-label="Alojamientos por ciudad"><span class="chip edinburgh"><i></i><b>Edimburgo</b><small>3 opciones</small></span>
-<span class="chip airport"><i></i><b>Aeropuerto</b><small>1 opción</small></span><span class="chip fortwilliam"><i></i><b>Fort William</b><small>1 opción</small></span><span class="chip inverness"><i></i><b>Inverness</b><small>2 opciones</small></span></div><div class="scroll"><table><thead><tr><th>Fechas</th><th>Alojamiento</th><th>Ubicación</th><th>Régimen</th><th>Parking</th><th>Descripción</th><th class="num">Precio</th><th class="num">Precio/pax/noche</th></tr></thead><tbody id="rows"><tr class="city-airport" data-i="0" tabindex="0" title="Centrar mapa en Holiday Inn Express Edinburgh Airport by IHG"><td><b>14/01/2026 - 15/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td><td><b>Holiday Inn Express Edinburgh Airport by IHG</b></td><td>Aeropuerto </td><td>AD</td><td>13 libras</td><td>4 habs</td><td class="num">343 €</td><td class="num">49.00 €</td></tr>
-<tr class="city-fortwilliam" data-i="1" tabindex="0" title="Centrar mapa en Cruachan Hotel"><td><b>15/01/2026 - 16/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td><td><b>Cruachan Hotel</b></td><td>Fort Williams</td><td>AD</td><td>Gratis</td><td>4 habs</td><td class="num">296 €</td><td class="num">42.29 €</td></tr>
-<tr class="city-inverness" data-i="2" tabindex="0" title="Centrar mapa en Alban and Abbey House"><td><b>16/01/2026 - 17/01/2026</b><small>Entrada 15:00 · Salida 10:30</small></td><td><b>Alban and Abbey House</b></td><td>Inverness</td><td>AL</td><td>Gratis</td><td>3 habs dobles + 1 ind</td><td class="num">264 €</td><td class="num">37.71 €</td></tr>
-<tr class="city-inverness" data-i="3" tabindex="0" title="Centrar mapa en Glen Mohr (Aun no reservado)"><td><b>16/01/2026 - 17/01/2026</b><small>Entrada 15:00 · Salida 10:30</small></td><td><b>Glen Mohr (Aun no reservado) <small class="badge">No reservado</small></b></td><td>Inverness</td><td>MP</td><td>No</td><td>1 apto 3 hab+ 1 hab hotel</td><td class="num">397 €</td><td class="num">56.71 €</td></tr>
-<tr class="city-edinburgh" data-i="4" tabindex="0" title="Centrar mapa en Edinburgh Centre - Richmond Residence"><td><b>17/01/2026 - 19/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td><td><b>Edinburgh Centre - Richmond Residence</b></td><td>Edimburgo</td><td>AL</td><td>-</td><td>1 apto de 3 habs + sofa cama</td><td class="num">423 €</td><td class="num">30.21 €</td></tr>
-<tr class="city-edinburgh" data-i="5" tabindex="0" title="Centrar mapa en Destiny Scotland - Q-Residence"><td><b>17/01/2026 - 19/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td><td><b>Destiny Scotland - Q-Residence</b></td><td>Edimburgo</td><td>AL</td><td>-</td><td>2 Aptos de 2 habs</td><td class="num">539 €</td><td class="num">38.50 €</td></tr>
-<tr class="city-edinburgh" data-i="6" tabindex="0" title="Centrar mapa en York Place Apartments by Destination Edinburgh"><td><b>17/01/2026 - 19/01/2026</b><small>Entrada 15:00 · Salida 10:30</small></td><td><b>York Place Apartments by Destination Edinburgh</b></td><td>Edimburgo</td><td>AL</td><td>-</td><td>1 apto de 3 habs + sofa cama en 1 de las hab</td><td class="num">555 €</td><td class="num">39.64 €</td></tr></tbody></table></div></section><section><h2>📍 Ubicación de los alojamientos</h2><p id="selected" class="muted">Todos los alojamientos aparecen en el mapa, identificados con el mismo color que en la tabla. Pulsa un marcador para ver sus datos.</p><div class="legend" role="group" aria-label="Alojamientos por ciudad"><span class="chip edinburgh"><i></i><b>Edimburgo</b><small>3 opciones</small></span>
-<span class="chip airport"><i></i><b>Aeropuerto</b><small>1 opción</small></span><span class="chip fortwilliam"><i></i><b>Fort William</b><small>1 opción</small></span><span class="chip inverness"><i></i><b>Inverness</b><small>2 opciones</small></span></div><div class="mapwrap"><div id="map" role="region" aria-label="Mapa interactivo con las ubicaciones de los siete hoteles"></div></div><p id="mapstatus" class="muted" aria-live="polite">El mapa se cargará al acercarte a esta sección…</p><div class="actions"><button id="overview" type="button">Ver todos los hoteles</button></div><p class="muted">Mapa: OpenFreeMap y MapLibre. Necesita Internet. Richmond Residence tiene una ubicación aproximada. Las fechas se han mantenido tal como aparecen en el Excel (enero de 2026).</p></section></main><script>
-(()=>{'use strict';
+
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escocia · alojamientos y mapa</title>
+
+<style>
+:root{
+--ink:#183844;
+--muted:#53727e;
+--line:#e1eaed;
+--surface:#fff;
+--bg:#eff5f6;
+--teal:#176a74
+}
+
+*{box-sizing:border-box}
+
+body{
+font-family:system-ui,Arial,sans-serif;
+background:var(--bg);
+color:var(--ink);
+margin:0
+}
+
+main{max-width:1450px;padding:20px;margin:auto}
+
+header{
+background:#123e4b;
+color:white;
+border-radius:16px;
+padding:22px 25px
+}
+
+h1{font-size:clamp(23px,3vw,34px);margin:0 0 8px}
+header p{margin:0;color:#d0e1e5}
+
+section{
+background:white;
+padding:20px;
+border-radius:14px;
+margin-top:17px;
+box-shadow:0 2px 14px #173f4c12
+}
+
+h2{margin:0 0 10px;font-size:20px}
+.muted{font-size:13px;color:var(--muted)}
+.scroll{overflow-x:auto}
+
+table{
+border-collapse:collapse;
+width:100%;
+font-size:13px;
+min-width:1000px
+}
+
+th{
+padding:14px 11px;
+text-align:left;
+background:#e8f3f3;
+border-bottom:2px solid #bcdbdc;
+white-space:nowrap
+}
+
+td{
+padding:13px 11px;
+border-bottom:1px solid var(--line);
+vertical-align:top
+}
+
+td b{font-weight:650}
+td small{display:block;margin-top:6px;color:var(--muted)}
+td.num{white-space:nowrap;text-align:right;font-weight:650}
+th.num{text-align:right}
+
+/* ENLACES DE BOOKING */
+.hotel-link{
+color:inherit;
+text-decoration:none;
+font-weight:650
+}
+
+.hotel-link:hover{
+color:#176a74;
+text-decoration:underline
+}
+
+tbody tr{cursor:pointer}
+tbody tr:hover,tbody tr:focus{
+background:#eaf7f6;
+outline:2px solid #69acad;
+outline-offset:-2px
+}
+
+tbody tr.selected{background:#ddf0ee}
+
+.badge{
+white-space:nowrap;
+display:inline-block!important;
+color:#93420c!important;
+background:#ffecd5;
+padding:2px 6px;
+border-radius:7px;
+margin-left:5px
+}
+
+#map{
+height:520px;
+border-radius:12px;
+border:1px solid var(--line)
+}
+
+.mapwrap{display:grid;grid-template-columns:1fr;gap:10px}
+
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+
+button{
+border:0;
+background:var(--teal);
+color:white;
+border-radius:8px;
+padding:10px 14px;
+font:inherit;
+cursor:pointer
+}
+
+button:focus-visible{outline:3px solid #86bed1}
+
+.legend{
+display:flex;
+flex-wrap:wrap;
+gap:9px;
+margin:14px 0
+}
+
+.chip{
+display:inline-flex;
+align-items:center;
+gap:8px;
+border-radius:10px;
+padding:9px 12px;
+font-size:13px;
+border:1px solid #dae5e7
+}
+
+.chip small{font-size:12px;color:#46636c}
+.chip i{
+display:inline-block;
+width:13px;
+height:13px;
+border-radius:50%;
+flex:none
+}
+
+.chip.edinburgh{background:#e6effd}
+.chip.edinburgh i{background:#2868cc}
+.chip.fortwilliam{background:#e1f5e9}
+.chip.fortwilliam i{background:#238453}
+.chip.inverness{background:#fff0df}
+.chip.inverness i{background:#bb6423}
+.chip.airport{background:#fce7f3}
+.chip.airport i{background:#d63384}
+
+tbody tr.city-edinburgh{background:#eff5ff}
+tbody tr.city-fortwilliam{background:#eaf9f0}
+tbody tr.city-inverness{background:#fff6ea}
+tbody tr.city-airport{background:#fce7f3}
+
+tbody tr.city-edinburgh:hover,
+tbody tr.city-edinburgh:focus{background:#d9e7fc}
+
+tbody tr.city-fortwilliam:hover,
+tbody tr.city-fortwilliam:focus{background:#d2f0de}
+
+tbody tr.city-inverness:hover,
+tbody tr.city-inverness:focus{background:#ffe9d0}
+
+tbody tr.city-airport:hover,
+tbody tr.city-airport:focus{background:#f9cfe3}
+
+tbody tr.selected{
+outline:3px solid #1a3948!important;
+outline-offset:-3px
+}
+
+tbody tr.selected.city-edinburgh{background:#d9e7fc}
+tbody tr.selected.city-fortwilliam{background:#d2f0de}
+tbody tr.selected.city-inverness{background:#ffe9d0}
+tbody tr.selected.city-airport{background:#f5b5d2}
+
+@media(max-width:650px){
+main{padding:10px}
+section{padding:12px}
+#map{height:440px}
+.chip{width:100%}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+<h1>🏨 Alojamientos del viaje a Escocia</h1>
+<p>Compara los 7 alojamientos con sus fechas, características y precios. Pulsa cualquier fila para localizarla en el mapa.</p>
+</header>
+
+<section>
+<h2>Tabla de alojamientos</h2>
+
+<p class="muted">
+Pulsa en el nombre del hotel para abrir su ficha de Booking.com.
+Pulsa en cualquier otra parte de la fila para localizarlo en el mapa.
+Los colores agrupan los alojamientos por ciudad.
+Glen Mhor figura expresamente como no reservado.
+</p>
+
+<div class="legend" role="group" aria-label="Alojamientos por ciudad">
+<span class="chip edinburgh"><i></i><b>Edimburgo</b><small>3 opciones</small></span>
+<span class="chip airport"><i></i><b>Aeropuerto</b><small>1 opción</small></span>
+<span class="chip fortwilliam"><i></i><b>Fort William</b><small>1 opción</small></span>
+<span class="chip inverness"><i></i><b>Inverness</b><small>2 opciones</small></span>
+</div>
+
+<div class="scroll">
+<table>
+<thead>
+<tr>
+<th>Fechas</th>
+<th>Alojamiento</th>
+<th>Ubicación</th>
+<th>Régimen</th>
+<th>Parking</th>
+<th>Descripción</th>
+<th class="num">Precio</th>
+<th class="num">Precio/pax/noche</th>
+</tr>
+</thead>
+
+<tbody id="rows">
+
+<tr class="city-airport" data-i="0" tabindex="0">
+<td><b>14/01/2026 - 15/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td>
+<td><b><a class="hotel-link" href="https://www.booking.com/Share-NMU0mk" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Holiday Inn Express Edinburgh Airport by IHG</a></b></td>
+<td>Aeropuerto</td>
+<td>AD</td>
+<td>13 libras</td>
+<td>4 habs</td>
+<td class="num">343 €</td>
+<td class="num">49.00 €</td>
+</tr>
+
+<tr class="city-fortwilliam" data-i="1" tabindex="0">
+<td><b>15/01/2026 - 16/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td>
+<td><b><a class="hotel-link" href="https://www.booking.com/Share-w4jZRi" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Cruachan Hotel</a></b></td>
+<td>Fort Williams</td>
+<td>AD</td>
+<td>Gratis</td>
+<td>4 habs</td>
+<td class="num">296 €</td>
+<td class="num">42.29 €</td>
+</tr>
+
+<tr class="city-inverness" data-i="2" tabindex="0">
+<td><b>16/01/2026 - 17/01/2026</b><small>Entrada 15:00 · Salida 10:30</small></td>
+<td><b><a class="hotel-link" href="https://www.booking.com/Share-GQZgnH" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Alban and Abbey House</a></b></td>
+<td>Inverness</td>
+<td>AL</td>
+<td>Gratis</td>
+<td>3 habs dobles + 1 ind</td>
+<td class="num">264 €</td>
+<td class="num">37.71 €</td>
+</tr>
+
+<tr class="city-inverness" data-i="3" tabindex="0">
+<td><b>16/01/2026 - 17/01/2026</b><small>Entrada 15:00 · Salida 10:30</small></td>
+<td>
+<b>
+<a class="hotel-link" href="https://www.booking.com/Share-qRuQvMQ" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Glen Mohr</a>
+<small class="badge">No reservado</small>
+</b>
+</td>
+<td>Inverness</td>
+<td>MP</td>
+<td>No</td>
+<td>1 apto 3 hab+ 1 hab hotel</td>
+<td class="num">397 €</td>
+<td class="num">56.71 €</td>
+</tr>
+
+<tr class="city-edinburgh" data-i="4" tabindex="0">
+<td><b>17/01/2026 - 19/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td>
+<td><b><a class="hotel-link" href="https://www.booking.com/Share-DmhguJ" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Edinburgh Centre - Richmond Residence</a></b></td>
+<td>Edimburgo</td>
+<td>AL</td>
+<td>-</td>
+<td>1 apto de 3 habs + sofa cama</td>
+<td class="num">423 €</td>
+<td class="num">30.21 €</td>
+</tr>
+
+<tr class="city-edinburgh" data-i="5" tabindex="0">
+<td><b>17/01/2026 - 19/01/2026</b><small>Entrada 15:00 · Salida 11:00</small></td>
+<td><b><a class="hotel-link" href="https://www.booking.com/Share-sg83lN" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Destiny Scotland - Q-Residence</a></b></td>
+<td>Edimburgo</td>
+<td>AL</td>
+<td>-</td>
+<td>2 Aptos de 2 habs</td>
+<td class="num">539 €</td>
+<td class="num">38.50 €</td>
+</tr>
+
+<tr class="city-edinburgh" data-i="6" tabindex="0">
+<td><b>17/01/2026 - 19/01/2026</b><small>Entrada 15:00 · Salida 10:30</small></td>
+<td><b><a class="hotel-link" href="https://www.booking.com/Share-SsID2V" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">York Place Apartments by Destination Edinburgh</a></b></td>
+<td>Edimburgo</td>
+<td>AL</td>
+<td>-</td>
+<td>1 apto de 3 habs + sofa cama en 1 de las hab</td>
+<td class="num">555 €</td>
+<td class="num">39.64 €</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>📍 Ubicación de los alojamientos</h2>
+
+<p id="selected" class="muted">
+Todos los alojamientos aparecen en el mapa, identificados con el mismo color que en la tabla. Pulsa un marcador para ver sus datos.
+</p>
+
+<div class="legend" role="group" aria-label="Alojamientos por ciudad">
+<span class="chip edinburgh"><i></i><b>Edimburgo</b><small>3 opciones</small></span>
+<span class="chip airport"><i></i><b>Aeropuerto</b><small>1 opción</small></span>
+<span class="chip fortwilliam"><i></i><b>Fort William</b><small>1 opción</small></span>
+<span class="chip inverness"><i></i><b>Inverness</b><small>2 opciones</small></span>
+</div>
+
+<div class="mapwrap">
+<div id="map" role="region" aria-label="Mapa interactivo con las ubicaciones de los siete hoteles"></div>
+</div>
+
+<p id="mapstatus" class="muted" aria-live="polite">
+El mapa se cargará al acercarte a esta sección…
+</p>
+
+<div class="actions">
+<button id="overview" type="button">Ver todos los hoteles</button>
+</div>
+
+<p class="muted">
+Mapa: OpenFreeMap y MapLibre. Necesita Internet.
+Richmond Residence tiene una ubicación aproximada.
+Las fechas se han mantenido tal como aparecen en el Excel (enero de 2026).
+</p>
+</section>
+
+</main>
+
+<script>
+(()=>{
+'use strict';
+
 const mapSection=document.getElementById('map');
 let mapAssetsLoading=false;
+
 function loadMapLibre(){
   if(mapAssetsLoading || window.maplibregl) return Promise.resolve();
+
   mapAssetsLoading=true;
+
   const css=document.createElement('link');
   css.rel='stylesheet';
   css.href='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css';
   document.head.appendChild(css);
+
   return new Promise((resolve,reject)=>{
     const script=document.createElement('script');
     script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';
     script.async=true;
     script.onload=resolve;
-    script.onerror=()=>{mapAssetsLoading=false;reject(new Error('No se pudo descargar la librería del mapa.'))};
+    script.onerror=()=>{
+      mapAssetsLoading=false;
+      reject(new Error('No se pudo descargar la librería del mapa.'));
+    };
     document.head.appendChild(script);
   });
 }
-const items=[{"name":"Holiday Inn Express Edinburgh Airport by IHG","location":"Aeropuerto ","start":"14/01/2026","end":"15/01/2026","checkin":"15:00","checkout":"11:00","meal":"AD","parking":"13 libras","description":"4 habs","price":343.0,"ppn":49.0,"lat":55.943413,"lon":-3.3745966,"option":false},{"name":"Cruachan Hotel","location":"Fort Williams","start":"15/01/2026","end":"16/01/2026","checkin":"15:00","checkout":"11:00","meal":"AD","parking":"Gratis","description":"4 habs","price":296.0,"ppn":42.29,"lat":56.81291,"lon":-5.1189833,"option":false},{"name":"Alban and Abbey House","location":"Inverness","start":"16/01/2026","end":"17/01/2026","checkin":"15:00","checkout":"10:30","meal":"AL","parking":"Gratis","description":"3 habs dobles + 1 ind","price":264.0,"ppn":37.71,"lat":57.47409,"lon":-4.235668,"option":false},{"name":"Glen Mohr (Aun no reservado)","location":"Inverness","start":"16/01/2026","end":"17/01/2026","checkin":"15:00","checkout":"10:30","meal":"MP","parking":"No","description":"1 apto 3 hab+ 1 hab hotel","price":397.0,"ppn":56.71,"lat":57.47404,"lon":-4.22642,"option":true},{"name":"Edinburgh Centre - Richmond Residence","location":"Edimburgo","start":"17/01/2026","end":"19/01/2026","checkin":"15:00","checkout":"11:00","meal":"AL","parking":"-","description":"1 apto de 3 habs + sofa cama","price":423.0,"ppn":30.21,"lat":55.9467,"lon":-3.1833,"option":true},{"name":"Destiny Scotland - Q-Residence","location":"Edimburgo","start":"17/01/2026","end":"19/01/2026","checkin":"15:00","checkout":"11:00","meal":"AL","parking":"-","description":"2 Aptos de 2 habs","price":539.0,"ppn":38.5,"lat":55.95463,"lon":-3.1987398,"option":true},{"name":"York Place Apartments by Destination Edinburgh","location":"Edimburgo","start":"17/01/2026","end":"19/01/2026","checkin":"15:00","checkout":"10:30","meal":"AL","parking":"-","description":"1 apto de 3 habs + sofa cama en 1 de las hab","price":555.0,"ppn":39.64,"lat":55.956394,"lon":-3.1910105,"option":true}];const $=id=>document.getElementById(id);let map,markers=[];const rows=[...document.querySelectorAll('#rows tr')];function fit(){if(!map)return;const bounds=new maplibregl.LngLatBounds();items.forEach(x=>bounds.extend([x.lon,x.lat]));map.fitBounds(bounds,{padding:45,maxZoom:13,duration:350})}function select(i){const x=items[i];rows.forEach((r,j)=>r.classList.toggle('selected',i===j));$('selected').textContent=x.name+' · '+x.location;if(map){map.flyTo({center:[x.lon,x.lat],zoom:15});markers[i].togglePopup();}}rows.forEach((r,i)=>{r.addEventListener('click',()=>select(i));r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(i)}})});$('overview').addEventListener('click',()=>{rows.forEach(r=>r.classList.remove('selected'));$('selected').textContent='Todos los hoteles y alternativas';fit()});function initMap(){
-  if(map) return;
-  if(!window.maplibregl){$('mapstatus').textContent='El mapa no ha cargado. Comprueba que tienes conexión a Internet.';return}
+
+const items=[
+{"name":"Holiday Inn Express Edinburgh Airport by IHG","location":"Aeropuerto","start":"14/01/2026","end":"15/01/2026","price":343.0,"lat":55.943413,"lon":-3.3745966},
+{"name":"Cruachan Hotel","location":"Fort Williams","start":"15/01/2026","end":"16/01/2026","price":296.0,"lat":56.81291,"lon":-5.1189833},
+{"name":"Alban and Abbey House","location":"Inverness","start":"16/01/2026","end":"17/01/2026","price":264.0,"lat":57.47409,"lon":-4.235668},
+{"name":"Glen Mohr (Aun no reservado)","location":"Inverness","start":"16/01/2026","end":"17/01/2026","price":397.0,"lat":57.47404,"lon":-4.22642},
+{"name":"Edinburgh Centre - Richmond Residence","location":"Edimburgo","start":"17/01/2026","end":"19/01/2026","price":423.0,"lat":55.9467,"lon":-3.1833},
+{"name":"Destiny Scotland - Q-Residence","location":"Edimburgo","start":"17/01/2026","end":"19/01/2026","price":539.0,"lat":55.95463,"lon":-3.1987398},
+{"name":"York Place Apartments by Destination Edinburgh","location":"Edimburgo","start":"17/01/2026","end":"19/01/2026","price":555.0,"lat":55.956394,"lon":-3.1910105}
+];
+
+const $=id=>document.getElementById(id);
+let map,markers=[];
+const rows=[...document.querySelectorAll('#rows tr')];
+
+function fit(){
+  if(!map)return;
+  const bounds=new maplibregl.LngLatBounds();
+  items.forEach(x=>bounds.extend([x.lon,x.lat]));
+  map.fitBounds(bounds,{padding:45,maxZoom:13,duration:350});
+}
+
+function select(i){
+  const x=items[i];
+  rows.forEach((r,j)=>r.classList.toggle('selected',i===j));
+  $('selected').textContent=x.name+' · '+x.location;
+
+  if(map){
+    map.flyTo({center:[x.lon,x.lat],zoom:15});
+    markers[i].togglePopup();
+  }
+}
+
+rows.forEach((r,i)=>{
+  r.addEventListener('click',()=>select(i));
+
+  r.addEventListener('keydown',e=>{
+    if(e.key==='Enter'||e.key===' '){
+      e.preventDefault();
+      select(i);
+    }
+  });
+});
+
+$('overview').addEventListener('click',()=>{
+  rows.forEach(r=>r.classList.remove('selected'));
+  $('selected').textContent='Todos los hoteles y alternativas';
+  if(!mapStarted)startMap();
+  if(map)fit();
+});
+
+function initMap(){
+  if(map)return;
+
+  if(!window.maplibregl){
+    $('mapstatus').textContent='El mapa no ha cargado. Comprueba que tienes conexión a Internet.';
+    return;
+  }
+
   try{
     map=new maplibregl.Map({
       container:'map',
@@ -39,38 +459,89 @@ const items=[{"name":"Holiday Inn Express Edinburgh Airport by IHG","location":"
       zoom:6,
       attributionControl:true
     });
+
     map.addControl(new maplibregl.NavigationControl(),'top-right');
+
     items.forEach((x,i)=>{
       const e=document.createElement('button');
-      e.type='button';e.textContent=String(i+1);e.title=x.name;
-      e.style.cssText='width:32px;height:32px;border-radius:50%;border:2px solid white;background:'+(i===0?'#d63384':(i===1?'#238453':(i===2||i===3?'#bb6423':'#2868cc')))+';color:white;font-weight:700;box-shadow:0 2px 7px #1235;cursor:pointer';
+      e.type='button';
+      e.textContent=String(i+1);
+      e.title=x.name;
+
+      const color=i===0?'#d63384':
+        i===1?'#238453':
+        (i===2||i===3)?'#bb6423':'#2868cc';
+
+      e.style.cssText=
+        'width:32px;height:32px;border-radius:50%;border:2px solid white;background:'+color+
+        ';color:white;font-weight:700;box-shadow:0 2px 7px #1235;cursor:pointer';
+
       const popup=document.createElement('div');
-      const b=document.createElement('b');b.textContent=x.name;
-      const p=document.createElement('p');p.textContent=x.start+' - '+x.end+' · '+x.price+' €';
+      const b=document.createElement('b');
+      b.textContent=x.name;
+
+      const p=document.createElement('p');
+      p.textContent=x.start+' - '+x.end+' · '+x.price+' €';
+
       popup.append(b,p);
-      e.addEventListener('click',()=>{rows.forEach((r,j)=>r.classList.toggle('selected',i===j));$('selected').textContent=x.name+' · '+x.location});
-      const marker=new maplibregl.Marker({element:e}).setLngLat([x.lon,x.lat]).setPopup(new maplibregl.Popup({offset:18}).setDOMContent(popup)).addTo(map);
+
+      e.addEventListener('click',()=>{
+        rows.forEach((r,j)=>r.classList.toggle('selected',i===j));
+        $('selected').textContent=x.name+' · '+x.location;
+      });
+
+      const marker=new maplibregl.Marker({element:e})
+        .setLngLat([x.lon,x.lat])
+        .setPopup(new maplibregl.Popup({offset:18}).setDOMContent(popup))
+        .addTo(map);
+
       markers.push(marker);
     });
-    map.on('load',()=>{fit();$('mapstatus').textContent='Mapa interactivo cargado. Usa los botones + y − o la rueda del ratón para hacer zoom.'});
-    map.on('error',()=>{$('mapstatus').textContent='No se han podido cargar algunos elementos del mapa. Comprueba la conexión.'});
-  }catch(e){$('mapstatus').textContent='No se ha podido iniciar el mapa: '+e.message}
+
+    map.on('load',()=>{
+      fit();
+      $('mapstatus').textContent='Mapa interactivo cargado. Usa los botones + y − o la rueda del ratón para hacer zoom.';
+    });
+
+    map.on('error',()=>{
+      $('mapstatus').textContent='No se han podido cargar algunos elementos del mapa. Comprueba la conexión.';
+    });
+
+  }catch(e){
+    $('mapstatus').textContent='No se ha podido iniciar el mapa: '+e.message;
+  }
 }
+
 let mapStarted=false;
+
 function startMap(){
-  if(mapStarted) return;
+  if(mapStarted)return;
+
   mapStarted=true;
   $('mapstatus').textContent='Preparando el mapa…';
-  loadMapLibre().then(initMap).catch(e=>{$('mapstatus').textContent=e.message+' Recarga la página para volver a intentarlo.'});
+
+  loadMapLibre()
+    .then(initMap)
+    .catch(e=>{
+      $('mapstatus').textContent=e.message+' Recarga la página para volver a intentarlo.';
+    });
 }
+
 if('IntersectionObserver' in window){
   const observer=new IntersectionObserver(entries=>{
-    if(entries.some(entry=>entry.isIntersecting)){startMap();observer.disconnect()}
+    if(entries.some(entry=>entry.isIntersecting)){
+      startMap();
+      observer.disconnect();
+    }
   },{rootMargin:'500px 0px'});
+
   observer.observe(mapSection);
 }else{
   window.addEventListener('load',startMap,{once:true});
 }
-$('overview').addEventListener('click',()=>{if(!mapStarted)startMap();rows.forEach(r=>r.classList.remove('selected'));$('selected').textContent='Todos los hoteles y alternativas';if(map)fit()});
+
 })();
-</script></body></html>
+</script>
+
+</body>
+</html>
